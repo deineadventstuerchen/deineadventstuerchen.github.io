@@ -1,4 +1,4 @@
-import { h, statusLine, pick } from "../ui.js?v=eb71335f4c";
+import { h, statusLine, pick } from "../ui.js?v=b714f16fbb";
 
 const STAGES = ["⛄", "⛄", "⛄", "☃️", "☃️", "🌨️", "💧", "💧", "🫧"];
 const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");

@@ -1,8 +1,8 @@
 // Pinguin-Labor: die Pinguinrutsche (Türchen 22) als eigene Seite zum Spielen, Messen und Verstellen.
 // Nach jeder Runde steht die Auswertung samt Streckenbild da; die Regler ändern Physik und Strecke nur hier.
-import mount, { PHYSICS, DEFAULT_PHYSICS, DEFAULT_VALLEYS, VALLEYS, COURSE, TERRAIN, setValleys, valleyAt, storedRuns, logText } from "./games/wings.js?v=eb71335f4c";
-import { analyse, parseLog } from "./games/wings-log.js?v=eb71335f4c";
-import { h } from "./ui.js?v=eb71335f4c";
+import mount, { PHYSICS, DEFAULT_PHYSICS, DEFAULT_VALLEYS, VALLEYS, COURSE, TERRAIN, setValleys, valleyAt, storedRuns, logText } from "./games/wings.js?v=b714f16fbb";
+import { analyse, parseLog } from "./games/wings-log.js?v=b714f16fbb";
+import { h } from "./ui.js?v=b714f16fbb";
 
 const $ = (id) => document.getElementById(id);
 const toastEl = $("toast");

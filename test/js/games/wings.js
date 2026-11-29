@@ -1,4 +1,4 @@
-import { h, statusLine } from "../ui.js?v=eb71335f4c";
+import { h, statusLine } from "../ui.js?v=b714f16fbb";
 
 // Pinguinrutsche (nach Art von Tiny Wings): Der Pinguin rutscht über verschneite
 // Hügel. Halten macht ihn schwer: bergab gibt das Schwung, bergauf bremst es.

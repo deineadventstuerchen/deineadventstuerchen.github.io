@@ -90,9 +90,9 @@ h1 { font-family: var(--font); font-weight: 600; font-size: clamp(1.25rem, min(5
   font-family: var(--font); font-size: clamp(0.85rem, calc(var(--door) * 0.36), 2.4rem); font-weight: 700; color: var(--paper);
   text-shadow: 0 2px 6px rgba(0,0,0,0.4);
 }
-.door.locked .door-face { filter: saturate(0.5) brightness(0.75); }
-.door.locked .door-number::after { content: "🔒"; display: block; font-size: 0.55em; margin-top: 2px; opacity: 0.8; }
-.door.unlocked:not(.opened):hover .door-face { transform: rotateY(-18deg); }
+/* Geschlossene Türchen sehen alle gleich aus, ob ihr Tag schon da ist oder nicht: Die Zahl von heute will gesucht
+   werden. Erst das Antippen zeigt, ob ein Türchen schon aufgeht. */
+.door:not(.opened):hover .door-face { transform: rotateY(-18deg); }
 .door.opened .door-face { transform: rotateY(-112deg); opacity: 0.6; }
 .door.opened .door-inside::after {
   content: attr(data-day); position: absolute; right: 6px; bottom: 4px; font-size: 0.75rem; color: #fff; text-shadow: 0 1px 3px #000;

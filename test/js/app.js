@@ -1,7 +1,7 @@
-import { CONFIG } from "./config.js?v=eb71335f4c";
-import { DAYS } from "./days.js?v=eb71335f4c";
-import { decryptBytes, freeCode } from "./crypto.js?v=eb71335f4c";
-import { h, mulberry32, shuffle, sleep } from "./ui.js?v=eb71335f4c";
+import { CONFIG } from "./config.js?v=b714f16fbb";
+import { DAYS } from "./days.js?v=b714f16fbb";
+import { decryptBytes, freeCode } from "./crypto.js?v=b714f16fbb";
+import { h, mulberry32, shuffle, sleep } from "./ui.js?v=b714f16fbb";
 
 // Die Testseite liegt auf derselben Adresse wie der echte Kalender und teilt sich
 // darum dessen Browser-Speicher: eigener Schlüssel, sonst wären nach einem Test
@@ -180,7 +180,7 @@ function doorEl(entry) {
       class: `door${unlocked ? " unlocked" : " locked"}${seen ? " opened" : ""}${complete ? " complete" : ""}${seen && !complete && partOf(entry.day, "b") ? " pending" : ""}`,
       type: "button",
       dataset: { day: entry.day },
-      "aria-label": `Türchen ${entry.day}${complete ? ", beide Bilder offen" : seen ? ", erstes Bild offen, Spiel noch offen" : unlocked ? ", bereit" : ", noch geschlossen"}`,
+      "aria-label": `Türchen ${entry.day}${complete ? ", beide Bilder offen" : seen ? ", erstes Bild offen, Spiel noch offen" : ", geschlossen"}`,
       onClick: () => onDoorClick(entry, door),
     },
     h("span", { class: "door-face" }, h("span", { class: "door-number" }, entry.day)),
@@ -319,7 +319,7 @@ async function gameView(entry, { replay = false } = {}) {
   setHelp(null);
   let mod;
   try {
-    mod = await import(`./games/${entry.game}.js?v=eb71335f4c`);
+    mod = await import(`./games/${entry.game}.js?v=b714f16fbb`);
     if (token !== viewToken) return;
   } catch (err) {
     console.error(err);
